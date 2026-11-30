@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "labels": [
+    {
+      "id": "lead_001",
+      "expected_tier": "auto_route",
+      "rationale": "HR buyer at 2,400 employees with a recent layoff. This is an outplacement fit."
+    },
+    {
+      "id": "lead_002",
+      "expected_tier": "auto_route",
+      "rationale": "Chief people officer at an in-band healthcare employer that just cut about 60 roles."
+    },
+    {
+      "id": "lead_003",
+      "expected_tier": "auto_route",
+      "rationale": "L&D leader at a 1,200 person company that raised a Series C and is hiring."
+    },
+    {
+      "id": "lead_004",
+      "expected_tier": "auto_route",
+      "rationale": "Talent development director at 3,500 employees during a 400 person layoff."
+    },
+    {
+      "id": "lead_005",
+      "expected_tier": "auto_route",
+      "rationale": "Senior HR leader at 640 employees with a declining headcount."
+    },
+    {
+      "id": "lead_006",
+      "expected_tier": "auto_route",
+      "rationale": "CHRO at 4,100 employees with a large store layoff."
+    },
+    {
+      "id": "lead_007",
+      "expected_tier": "auto_route",
+      "rationale": "VP of HR at 780 employees during a reorg."
+    },
+    {
+      "id": "lead_008",
+      "expected_tier": "auto_route",
+      "rationale": "Head of People at 2,100 employees, hiring after a Series D."
+    },
+    {
+      "id": "lead_009",
+      "expected_tier": "auto_route",
+      "rationale": "Talent development leader at 2,600 employees. Bundled research confirms a layoff of about 120 people."
+    },
+    {
+      "id": "lead_010",
+      "expected_tier": "auto_route",
+      "rationale": "Head of HR at 980 employees with a hiring freeze and a layoff."
+    },
+    {
+      "id": "lead_011",
+      "expected_tier": "auto_route",
+      "rationale": "Chief HR officer at 1,500 employees after project slowdowns and layoffs."
+    },
+    {
+      "id": "lead_012",
+      "expected_tier": "auto_route",
+      "rationale": "People operations VP at a Series B company. Bundled research puts headcount at 430, inside the band, and the company is hiring."
+    },
+    {
+      "id": "lead_013",
+      "expected_tier": "auto_route",
+      "rationale": "Learning director at 3,200 employees during layoffs."
+    },
+    {
+      "id": "lead_014",
+      "expected_tier": "auto_route",
+      "rationale": "CHRO at 2,700 employees in a reorg with declining headcount."
+    },
+    {
+      "id": "lead_015",
+      "expected_tier": "auto_route",
+      "rationale": "L&D director at 1,900 employees that is actively hiring."
+    },
+    {
+      "id": "lead_016",
+      "expected_tier": "human_review",
+      "rationale": "Right buyer and in-band headcount, but no workforce trigger. A person should decide before outreach."
+    },
+    {
+      "id": "lead_017",
+      "expected_tier": "human_review",
+      "rationale": "Layoffs at an in-band company, but an HR manager usually does not own the program budget."
+    },
+    {
+      "id": "lead_018",
+      "expected_tier": "human_review",
+      "rationale": "In-band company that is hiring after funding, but the contact is an HR business partner."
+    },
+    {
+      "id": "lead_019",
+      "expected_tier": "human_review",
+      "rationale": "Layoffs at an in-band bank, but a people partner is an influencer rather than the buyer."
+    },
+    {
+      "id": "lead_020",
+      "expected_tier": "human_review",
+      "rationale": "Layoffs at an in-band company, but the title is only Director, so the buying role is unclear."
+    },
+    {
+      "id": "lead_021",
+      "expected_tier": "human_review",
+      "rationale": "CHRO and layoffs, but headcount is unknown, so the size check is incomplete."
+    },
+    {
+      "id": "lead_022",
+      "expected_tier": "disqualify",
+      "rationale": "People leader with a small layoff, but 42 employees is below the size where an employer program fits."
+    },
+    {
+      "id": "lead_023",
+      "expected_tier": "human_review",
+      "rationale": "CHRO and a large layoff, but 28,000 employees is outside the stated band and needs a different motion."
+    },
+    {
+      "id": "lead_024",
+      "expected_tier": "disqualify",
+      "rationale": "The company sells coaching, so it is a competitor rather than a buyer."
+    },
+    {
+      "id": "lead_025",
+      "expected_tier": "disqualify",
+      "rationale": "Interns are not buyers for either offer."
+    },
+    {
+      "id": "lead_026",
+      "expected_tier": "disqualify",
+      "rationale": "A recruiter at a staffing firm is outside the buyer set."
+    },
+    {
+      "id": "lead_027",
+      "expected_tier": "disqualify",
+      "rationale": "An engineer with no transition signal is not a coaching lead."
+    },
+    {
+      "id": "lead_028",
+      "expected_tier": "disqualify",
+      "rationale": "Office manager at a 35 person clinic is outside both profiles."
+    },
+    {
+      "id": "lead_029",
+      "expected_tier": "disqualify",
+      "rationale": "A warehouse associate is not the buyer, even when the company has layoffs."
+    },
+    {
+      "id": "lead_030",
+      "expected_tier": "disqualify",
+      "rationale": "A student title is out of profile."
+    },
+    {
+      "id": "lead_031",
+      "expected_tier": "auto_route",
+      "rationale": "Mid-career product manager with both a transition flag and a personal layoff."
+    },
+    {
+      "id": "lead_032",
+      "expected_tier": "human_review",
+      "rationale": "Engineering director in transition after a layoff, but there is no company domain, so identity is thin."
+    },
+    {
+      "id": "lead_033",
+      "expected_tier": "human_review",
+      "rationale": "Principal designer with a transition flag only. Possible individual buyer, not enough to auto-enroll."
+    },
+    {
+      "id": "lead_034",
+      "expected_tier": "disqualify",
+      "rationale": "Senior manager with no transition or layoff signal."
+    },
+    {
+      "id": "lead_035",
+      "expected_tier": "human_review",
+      "rationale": "Layoffs at an in-band company, but talent acquisition is adjacent to the buyer and does not own outplacement."
+    },
+    {
+      "id": "lead_036",
+      "expected_tier": "human_review",
+      "rationale": "Funded in-band company, but the contact owns recruiting rather than a career program."
+    },
+    {
+      "id": "lead_037",
+      "expected_tier": "human_review",
+      "rationale": "In-band company, but the title is missing, so nobody can tell who the buyer is."
+    },
+    {
+      "id": "lead_038",
+      "expected_tier": "auto_route",
+      "rationale": "Chief learning officer at 4,500 employees during a 250 person layoff."
+    },
+    {
+      "id": "lead_039",
+      "expected_tier": "auto_route",
+      "rationale": "SVP People at 5,000 employees, the top of the band, with layoffs."
+    },
+    {
+      "id": "lead_040",
+      "expected_tier": "human_review",
+      "rationale": "HR director with layoffs, but 199 employees is just outside the band."
+    },
+    {
+      "id": "lead_041",
+      "expected_tier": "disqualify",
+      "rationale": "The company sells outplacement, so it is a competitor rather than a buyer."
+    },
+    {
+      "id": "lead_042",
+      "expected_tier": "human_review",
+      "rationale": "CHRO with layoffs, but 120 employees is under the band."
+    },
+    {
+      "id": "lead_043",
+      "expected_tier": "disqualify",
+      "rationale": "A people operations coordinator is not the buyer."
+    },
+    {
+      "id": "lead_044",
+      "expected_tier": "auto_route",
+      "rationale": "People Experience Lead at 2,200 employees owns the employee experience budget, and the company laid off about 200 people."
+    },
+    {
+      "id": "lead_045",
+      "expected_tier": "human_review",
+      "rationale": "Chief of Staff at 1,500 employees during layoffs may run the response, but may not own the budget."
+    },
+    {
+      "id": "lead_046",
+      "expected_tier": "auto_route",
+      "rationale": "Head of People at 200 employees, the bottom of the band, with funding and hiring."
+    },
+    {
+      "id": "lead_047",
+      "expected_tier": "disqualify",
+      "rationale": "Engineering director with no transition or layoff signal."
+    },
+    {
+      "id": "lead_048",
+      "expected_tier": "human_review",
+      "rationale": "VP of HR with layoffs, but 8,000 employees is above the band."
+    },
+    {
+      "id": "lead_049",
+      "expected_tier": "human_review",
+      "rationale": "Chief people officer during a reorg, but 15,000 employees is above the band."
+    },
+    {
+      "id": "lead_050",
+      "expected_tier": "human_review",
+      "rationale": "In-band company with layoffs, but a learning manager is an influencer rather than the buyer."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "lead-scoring-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Research, score, and route leads for Clearpath Careers, with an offline rules scorer and a labeled evaluation set.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/cli.ts run",
+    "eval": "tsx src/cli.ts eval",
+    "lead-scoring-agent": "tsx src/cli.ts",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "export:csv": "tsx scripts/export-leads-csv.ts"
+  },
+  "author": "San Aung",
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "@types/node": "^22.10.1",
+    "eslint": "^9.16.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.0",
+    "vitest": "^2.1.8"
+  }
+}

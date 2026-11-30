@@ -1,0 +1,634 @@
+[
+  {
+    "id": "lead_001",
+    "company": "Northwind Logistics",
+    "domain": "northwind-logistics.example",
+    "person_name": "Alicia Chen",
+    "title": "VP of People",
+    "email": "alicia.chen@northwind-logistics.example",
+    "signals": {
+      "headcount": 2400,
+      "recent_layoffs": true,
+      "layoff_count": 180,
+      "headcount_trend": "decline"
+    }
+  },
+  {
+    "id": "lead_002",
+    "company": "Harborline Health",
+    "domain": "harborline-health.example",
+    "person_name": "Marcus Hale",
+    "title": "Chief People Officer",
+    "email": "marcus.hale@harborline-health.example",
+    "signals": {
+      "headcount": 890,
+      "recent_layoffs": true,
+      "layoff_count": 60
+    }
+  },
+  {
+    "id": "lead_003",
+    "company": "Brightlane Software",
+    "domain": "brightlane.example",
+    "person_name": "Priya Shah",
+    "title": "Head of L&D",
+    "email": "priya.shah@brightlane.example",
+    "signals": {
+      "headcount": 1200,
+      "funding_stage": "Series C",
+      "hiring": true,
+      "headcount_trend": "growth"
+    }
+  },
+  {
+    "id": "lead_004",
+    "company": "Copperline Manufacturing",
+    "domain": "copperline-mfg.example",
+    "person_name": "Elena Vasquez",
+    "title": "Director of Talent Development",
+    "email": "elena.vasquez@copperline-mfg.example",
+    "signals": {
+      "headcount": 3500,
+      "recent_layoffs": true,
+      "layoff_count": 400,
+      "headcount_trend": "decline"
+    }
+  },
+  {
+    "id": "lead_005",
+    "company": "Fieldnote Analytics",
+    "domain": "fieldnote.example",
+    "person_name": "Jonah Adler",
+    "title": "SVP Human Resources",
+    "email": "jonah.adler@fieldnote.example",
+    "signals": {
+      "headcount": 640,
+      "headcount_trend": "decline"
+    }
+  },
+  {
+    "id": "lead_006",
+    "company": "Lumenford Retail",
+    "domain": "lumenford.example",
+    "person_name": "Camille Brooks",
+    "title": "CHRO",
+    "email": "camille.brooks@lumenford.example",
+    "signals": {
+      "headcount": 4100,
+      "recent_layoffs": true,
+      "layoff_count": 900
+    }
+  },
+  {
+    "id": "lead_007",
+    "company": "Pebble Pine Foods",
+    "domain": "pebblepine-foods.example",
+    "person_name": "Andre Wallace",
+    "title": "VP of Human Resources",
+    "email": "andre.wallace@pebblepine-foods.example",
+    "signals": {
+      "headcount": 780,
+      "reorg": true
+    }
+  },
+  {
+    "id": "lead_008",
+    "company": "Aster Relay",
+    "domain": "asterrelay.example",
+    "person_name": "Naomi Park",
+    "title": "Head of People",
+    "email": "naomi.park@asterrelay.example",
+    "signals": {
+      "headcount": 2100,
+      "funding_stage": "Series D",
+      "hiring": true,
+      "headcount_trend": "growth"
+    }
+  },
+  {
+    "id": "lead_009",
+    "company": "Westbridge Clinics",
+    "domain": "westbridge-clinics.example",
+    "person_name": "Helen Cho",
+    "title": "VP of Talent Development",
+    "email": "helen.cho@westbridge-clinics.example",
+    "signals": {
+      "headcount": 2600
+    }
+  },
+  {
+    "id": "lead_010",
+    "company": "Summit Parcel",
+    "domain": "summitparcel.example",
+    "person_name": "Luis Ortega",
+    "title": "Head of HR",
+    "email": "luis.ortega@summitparcel.example",
+    "signals": {
+      "headcount": 980,
+      "recent_layoffs": true,
+      "layoff_count": 40,
+      "hiring_freeze": true
+    }
+  },
+  {
+    "id": "lead_011",
+    "company": "Oak Iron Construction",
+    "domain": "oakiron.example",
+    "person_name": "Ruth Keller",
+    "title": "Chief Human Resources Officer",
+    "email": "ruth.keller@oakiron.example",
+    "signals": {
+      "headcount": 1500,
+      "recent_layoffs": true,
+      "layoff_count": 90
+    }
+  },
+  {
+    "id": "lead_012",
+    "company": "Nimbus Ledger",
+    "domain": "nimbusledger.example",
+    "person_name": "Samir Patel",
+    "title": "VP People Operations",
+    "email": "samir.patel@nimbusledger.example",
+    "signals": {
+      "funding_stage": "Series B",
+      "hiring": true
+    },
+    "notes": "Headcount was blank in the export."
+  },
+  {
+    "id": "lead_013",
+    "company": "Redcedar Hospitality",
+    "domain": "redcedar.example",
+    "person_name": "Fiona Blake",
+    "title": "Director of Learning",
+    "email": "fiona.blake@redcedar.example",
+    "signals": {
+      "headcount": 3200,
+      "recent_layoffs": true,
+      "layoff_count": 150
+    }
+  },
+  {
+    "id": "lead_014",
+    "company": "Halcyon Grid",
+    "domain": "halcyon-grid.example",
+    "person_name": "Walter Sims",
+    "title": "CHRO",
+    "email": "walter.sims@halcyon-grid.example",
+    "signals": {
+      "headcount": 2700,
+      "reorg": true,
+      "headcount_trend": "decline"
+    }
+  },
+  {
+    "id": "lead_015",
+    "company": "Kindling Mutual",
+    "domain": "kindling-mutual.example",
+    "person_name": "Teresa Nguyen",
+    "title": "Director of L&D",
+    "email": "teresa.nguyen@kindling-mutual.example",
+    "signals": {
+      "headcount": 1900,
+      "hiring": true
+    }
+  },
+  {
+    "id": "lead_016",
+    "company": "Marlowe Credit Union",
+    "domain": "marlowe-cu.example",
+    "person_name": "Patrick Dean",
+    "title": "Head of Learning and Development",
+    "email": "patrick.dean@marlowe-cu.example",
+    "signals": {
+      "headcount": 860
+    }
+  },
+  {
+    "id": "lead_017",
+    "company": "Bluehaven Hotels",
+    "domain": "bluehaven.example",
+    "person_name": "Gina Morales",
+    "title": "HR Manager",
+    "email": "gina.morales@bluehaven.example",
+    "signals": {
+      "headcount": 2200,
+      "recent_layoffs": true,
+      "layoff_count": 300
+    }
+  },
+  {
+    "id": "lead_018",
+    "company": "Copper Finch Tech",
+    "domain": "copperfinch.example",
+    "person_name": "Evan Brooks",
+    "title": "HR Business Partner",
+    "email": "evan.brooks@copperfinch.example",
+    "signals": {
+      "headcount": 540,
+      "funding_stage": "Series A",
+      "hiring": true
+    }
+  },
+  {
+    "id": "lead_019",
+    "company": "Sable River Bank",
+    "domain": "sableriver.example",
+    "person_name": "Monica Ellison",
+    "title": "People Partner",
+    "email": "monica.ellison@sableriver.example",
+    "signals": {
+      "headcount": 3100,
+      "recent_layoffs": true,
+      "layoff_count": 80
+    }
+  },
+  {
+    "id": "lead_020",
+    "company": "Quarry Software",
+    "domain": "quarry.example",
+    "person_name": "Chris Dalton",
+    "title": "Director",
+    "email": "chris.dalton@quarry.example",
+    "signals": {
+      "headcount": 1800,
+      "recent_layoffs": true,
+      "layoff_count": 40
+    },
+    "notes": "Title came through as Director with no function."
+  },
+  {
+    "id": "lead_021",
+    "company": "Vesper Robotics",
+    "domain": "vesper-robotics.example",
+    "person_name": "Anika Rao",
+    "title": "CHRO",
+    "email": "anika.rao@vesper-robotics.example",
+    "signals": {
+      "recent_layoffs": true,
+      "layoff_count": 25
+    },
+    "notes": "Headcount was not on the row."
+  },
+  {
+    "id": "lead_022",
+    "company": "Little Oak Studio",
+    "domain": "littleoak.example",
+    "person_name": "Ben Carter",
+    "title": "VP of People",
+    "email": "ben.carter@littleoak.example",
+    "signals": {
+      "headcount": 42,
+      "recent_layoffs": true,
+      "layoff_count": 5
+    }
+  },
+  {
+    "id": "lead_023",
+    "company": "Continental Apex",
+    "domain": "continental-apex.example",
+    "person_name": "Diane Frost",
+    "title": "CHRO",
+    "email": "diane.frost@continental-apex.example",
+    "signals": {
+      "headcount": 28000,
+      "recent_layoffs": true,
+      "layoff_count": 2000
+    }
+  },
+  {
+    "id": "lead_024",
+    "company": "Pathwise Coaching",
+    "domain": "pathwise-coaching.example",
+    "person_name": "Jordan Lee",
+    "title": "VP of People",
+    "email": "jordan.lee@pathwise-coaching.example",
+    "signals": {
+      "headcount": 400,
+      "recent_layoffs": true,
+      "layoff_count": 15
+    }
+  },
+  {
+    "id": "lead_025",
+    "company": "Campus First",
+    "domain": "campusfirst.example",
+    "person_name": "Tyler Brooks",
+    "title": "Marketing Intern",
+    "email": "tyler.brooks@campusfirst.example",
+    "signals": {
+      "headcount": 4000
+    }
+  },
+  {
+    "id": "lead_026",
+    "company": "Peak Staffing",
+    "domain": "peakstaffing.example",
+    "person_name": "Nina Shah",
+    "title": "Senior Recruiter",
+    "email": "nina.shah@peakstaffing.example",
+    "signals": {
+      "headcount": 300,
+      "hiring": true
+    }
+  },
+  {
+    "id": "lead_027",
+    "company": "Kite Software",
+    "domain": "kite-software.example",
+    "person_name": "Omar Farouk",
+    "title": "Software Engineer",
+    "email": "omar.farouk@kite-software.example",
+    "signals": {
+      "headcount": 800,
+      "hiring": true
+    }
+  },
+  {
+    "id": "lead_028",
+    "company": "Glassmile Dental",
+    "domain": "glassmile.example",
+    "person_name": "Sophie Grant",
+    "title": "Office Manager",
+    "email": "sophie.grant@glassmile.example",
+    "signals": {
+      "headcount": 35
+    }
+  },
+  {
+    "id": "lead_029",
+    "company": "Highline Freight",
+    "domain": "highline-freight.example",
+    "person_name": "Pete Harmon",
+    "title": "Warehouse Associate",
+    "email": "pete.harmon@highline-freight.example",
+    "signals": {
+      "headcount": 1400,
+      "recent_layoffs": true,
+      "layoff_count": 60
+    }
+  },
+  {
+    "id": "lead_030",
+    "company": "Emberline Labs",
+    "domain": "emberline.example",
+    "person_name": "Rachel Kim",
+    "title": "Student Career Advisor",
+    "email": "rachel.kim@emberline.example",
+    "signals": {
+      "headcount": 80
+    }
+  },
+  {
+    "id": "lead_031",
+    "company": "Helios Apps",
+    "domain": "helios-apps.example",
+    "person_name": "Dana Okonkwo",
+    "title": "Senior Product Manager",
+    "email": "dana.okonkwo@helios-apps.example",
+    "signals": {
+      "headcount": 600,
+      "career_transition": true,
+      "layoff_affected": true
+    }
+  },
+  {
+    "id": "lead_032",
+    "company": "Independent",
+    "domain": "",
+    "person_name": "Greg Salinas",
+    "title": "Director of Engineering",
+    "email": "",
+    "signals": {
+      "career_transition": true,
+      "layoff_affected": true
+    }
+  },
+  {
+    "id": "lead_033",
+    "company": "Solace Retail",
+    "domain": "solace-retail.example",
+    "person_name": "Maya Chen",
+    "title": "Principal Designer",
+    "email": "maya.chen@solace-retail.example",
+    "signals": {
+      "headcount": 900,
+      "career_transition": true
+    }
+  },
+  {
+    "id": "lead_034",
+    "company": "Bramble Health",
+    "domain": "bramble-health.example",
+    "person_name": "Victor Lang",
+    "title": "Senior Manager",
+    "email": "victor.lang@bramble-health.example",
+    "signals": {
+      "headcount": 1100
+    }
+  },
+  {
+    "id": "lead_035",
+    "company": "Brickyard Media",
+    "domain": "brickyard-media.example",
+    "person_name": "Hannah Cole",
+    "title": "VP of Talent Acquisition",
+    "email": "hannah.cole@brickyard-media.example",
+    "signals": {
+      "headcount": 2500,
+      "recent_layoffs": true,
+      "layoff_count": 70
+    }
+  },
+  {
+    "id": "lead_036",
+    "company": "Fern Data",
+    "domain": "fern-data.example",
+    "person_name": "Owen Price",
+    "title": "Head of Talent Acquisition",
+    "email": "owen.price@fern-data.example",
+    "signals": {
+      "headcount": 900,
+      "funding_stage": "Series A"
+    }
+  },
+  {
+    "id": "lead_037",
+    "company": "Northstar Goods",
+    "domain": "northstar-goods.example",
+    "person_name": "Alex Rivera",
+    "title": "",
+    "email": "alex.rivera@northstar-goods.example",
+    "signals": {
+      "headcount": 1500
+    },
+    "notes": "Spreadsheet row was missing a title."
+  },
+  {
+    "id": "lead_038",
+    "company": "Cobalt Mining",
+    "domain": "cobalt-mining.example",
+    "person_name": "Irene Walsh",
+    "title": "Chief Learning Officer",
+    "email": "irene.walsh@cobalt-mining.example",
+    "signals": {
+      "headcount": 4500,
+      "recent_layoffs": true,
+      "layoff_count": 250
+    }
+  },
+  {
+    "id": "lead_039",
+    "company": "Yellowbird Airlines",
+    "domain": "yellowbird.example",
+    "person_name": "Tomo Abe",
+    "title": "SVP People",
+    "email": "tomo.abe@yellowbird.example",
+    "signals": {
+      "headcount": 5000,
+      "recent_layoffs": true,
+      "layoff_count": 300
+    }
+  },
+  {
+    "id": "lead_040",
+    "company": "Birch and Bond Insurance",
+    "domain": "birchbond.example",
+    "person_name": "Patricia Nguyen",
+    "title": "Director of Human Resources",
+    "email": "patricia.nguyen@birchbond.example",
+    "signals": {
+      "headcount": 199,
+      "recent_layoffs": true,
+      "layoff_count": 20
+    }
+  },
+  {
+    "id": "lead_041",
+    "company": "Pond and Pine Outplacement",
+    "domain": "pondpine-outplacement.example",
+    "person_name": "Carla Diaz",
+    "title": "Director of L&D",
+    "email": "carla.diaz@pondpine-outplacement.example",
+    "signals": {
+      "headcount": 800
+    }
+  },
+  {
+    "id": "lead_042",
+    "company": "Lantern Bio",
+    "domain": "lantern-bio.example",
+    "person_name": "Miles Carter",
+    "title": "CHRO",
+    "email": "miles.carter@lantern-bio.example",
+    "signals": {
+      "headcount": 120,
+      "recent_layoffs": true,
+      "layoff_count": 12
+    }
+  },
+  {
+    "id": "lead_043",
+    "company": "Maple Street Clinic",
+    "domain": "maplestreet.example",
+    "person_name": "Nora Patel",
+    "title": "People Operations Coordinator",
+    "email": "nora.patel@maplestreet.example",
+    "signals": {
+      "headcount": 600,
+      "recent_layoffs": true,
+      "layoff_count": 15
+    }
+  },
+  {
+    "id": "lead_044",
+    "company": "Silverline Devices",
+    "domain": "silverline-devices.example",
+    "person_name": "Audrey Lin",
+    "title": "People Experience Lead",
+    "email": "audrey.lin@silverline-devices.example",
+    "signals": {
+      "headcount": 2200,
+      "recent_layoffs": true,
+      "layoff_count": 200
+    },
+    "notes": "Owns the employee experience budget and is the likely buyer for outplacement."
+  },
+  {
+    "id": "lead_045",
+    "company": "Hartwell Industrial",
+    "domain": "hartwell.example",
+    "person_name": "Simon Blake",
+    "title": "Chief of Staff",
+    "email": "simon.blake@hartwell.example",
+    "signals": {
+      "headcount": 1500,
+      "recent_layoffs": true,
+      "layoff_count": 80
+    },
+    "notes": "Runs the layoff response for the CEO, but the title is not an HR title."
+  },
+  {
+    "id": "lead_046",
+    "company": "Juniper Payments",
+    "domain": "juniper-payments.example",
+    "person_name": "Leila Haddad",
+    "title": "Head of People",
+    "email": "leila.haddad@juniper-payments.example",
+    "signals": {
+      "headcount": 200,
+      "funding_stage": "Seed",
+      "hiring": true
+    }
+  },
+  {
+    "id": "lead_047",
+    "company": "Arclight Media",
+    "domain": "arclight-media.example",
+    "person_name": "Chris Poon",
+    "title": "Director of Engineering",
+    "email": "chris.poon@arclight-media.example",
+    "signals": {
+      "headcount": 220
+    }
+  },
+  {
+    "id": "lead_048",
+    "company": "Vela Hospitals",
+    "domain": "vela-hospitals.example",
+    "person_name": "Margaret Cho",
+    "title": "VP of HR",
+    "email": "margaret.cho@vela-hospitals.example",
+    "signals": {
+      "headcount": 8000,
+      "recent_layoffs": true,
+      "layoff_count": 500
+    }
+  },
+  {
+    "id": "lead_049",
+    "company": "Keystone Retail Group",
+    "domain": "keystone-retail.example",
+    "person_name": "Adam Wright",
+    "title": "Chief People Officer",
+    "email": "adam.wright@keystone-retail.example",
+    "signals": {
+      "headcount": 15000,
+      "reorg": true
+    }
+  },
+  {
+    "id": "lead_050",
+    "company": "Open Road Logistics",
+    "domain": "openroad.example",
+    "person_name": "Sandra Kim",
+    "title": "Learning Manager",
+    "email": "sandra.kim@openroad.example",
+    "signals": {
+      "headcount": 2700,
+      "recent_layoffs": true,
+      "layoff_count": 110
+    }
+  }
+]

@@ -22,7 +22,7 @@ export function companyLevelEnrichment(record: EnrichmentRecord | undefined): En
   if (!record) {
     return {
       research_summary: "No bundled research for this lead.",
-      sources: ["mock:none"],
+      sources: ["bundled:none"],
       signals: {},
     };
   }
@@ -36,7 +36,7 @@ export function companyLevelEnrichment(record: EnrichmentRecord | undefined): En
     industry: record.industry,
     research_summary:
       "Company-level research matched on domain. Person-specific signals and notes were not copied.",
-    sources: ["mock:domain"],
+    sources: ["bundled:domain"],
     signals,
   };
 }
@@ -45,7 +45,7 @@ export function recordToEnrichment(record: EnrichmentRecord | undefined): Enrich
   if (!record) {
     return {
       research_summary: "No bundled research for this lead.",
-      sources: ["mock:none"],
+      sources: ["bundled:none"],
       signals: {},
     };
   }
@@ -54,7 +54,7 @@ export function recordToEnrichment(record: EnrichmentRecord | undefined): Enrich
     domain: record.domain,
     industry: record.industry,
     research_summary: record.research_summary?.trim() || "Bundled research record had no summary.",
-    sources: record.sources && record.sources.length > 0 ? [...record.sources] : ["mock:bundled"],
+    sources: record.sources && record.sources.length > 0 ? [...record.sources] : ["bundled"],
     signals: record.signals ?? {},
   };
 }

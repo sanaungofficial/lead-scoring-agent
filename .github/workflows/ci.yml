@@ -6,7 +6,7 @@ on:
 
 jobs:
   check:
-    name: lint, typecheck, test, eval
+    name: lint, typecheck, accuracy evaluation
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -27,10 +27,10 @@ jobs:
       - name: Typecheck
         run: npm run typecheck
 
-      - name: Test
+      - name: Run checks
         run: npm test
 
-      - name: Eval
+      - name: Accuracy evaluation
         run: npm run eval
 
       - name: Confirm eval report is unchanged

@@ -14,10 +14,10 @@ import { RulesScorer, type Scorer } from "./score/rulesScorer";
 export const HELP = `lead-scoring-agent
 
 Usage:
-  lead-scoring-agent run [--input data/leads.json] [--out output] [--scorer rules|llm] [--provider mock|live]
+  lead-scoring-agent run [--input data/leads.json] [--out output] [--scorer rules|llm] [--provider bundled|live]
   lead-scoring-agent eval [--input data/leads.json] [--golden data/golden.json] [--report reports/eval-rules.md]
 
-The default scorer is rules. The default enrichment provider reads bundled research and needs no API key.
+The default scorer is rules. The default enrichment provider reads the research shipped with this agent and needs no API key.
 `;
 
 function printSummary(output: PipelineOutput, outDir: string): void {

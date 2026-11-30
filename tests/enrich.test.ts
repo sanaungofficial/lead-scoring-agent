@@ -21,7 +21,7 @@ describe("enrichment", () => {
   it("lets an explicit raw false beat a bundled true", () => {
     const merged = mergeLead(enriched({ signals: { recent_layoffs: false, headcount: 1000 } }), {
       research_summary: "Bundled file says layoffs.",
-      sources: ["mock:bundled"],
+      sources: ["bundled"],
       signals: { recent_layoffs: true, layoff_count: 10 },
     });
     expect(merged.signals.recent_layoffs).toBe(false);
@@ -33,7 +33,7 @@ describe("enrichment", () => {
     const clinics = leads.find((lead) => lead.id === "lead_009");
     expect(nimbus?.signals.headcount).toBeUndefined();
     expect(clinics?.signals.recent_layoffs).toBeUndefined();
-    if (!nimbus || !clinics) throw new Error("missing demo leads");
+    if (!nimbus || !clinics) throw new Error("missing leads");
 
     const nimbusMerged = mergeLead(nimbus, await provider.enrich(nimbus));
     const clinicsMerged = mergeLead(clinics, await provider.enrich(clinics));

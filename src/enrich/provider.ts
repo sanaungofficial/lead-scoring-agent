@@ -14,7 +14,7 @@ export type EnrichmentProvider = {
 };
 
 export class MockEnrichmentProvider implements EnrichmentProvider {
-  readonly name = "mock";
+  readonly name = "bundled";
 
   constructor(private readonly records: EnrichmentRecord[]) {}
 
@@ -86,7 +86,7 @@ export class LiveSearchEnrichmentProvider implements EnrichmentProvider {
   async enrich(lead: Lead): Promise<Enrichment> {
     if (!this.options.apiUrl || !this.options.apiKey) {
       throw new InputError(
-        "Live enrichment requires SEARCH_API_URL and SEARCH_API_KEY. Set ENRICHMENT_PROVIDER=mock to run offline.",
+        "Live enrichment requires SEARCH_API_URL and SEARCH_API_KEY. Set ENRICHMENT_PROVIDER=bundled to use the research shipped with this agent.",
       );
     }
     let endpoint: URL;

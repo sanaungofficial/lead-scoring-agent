@@ -30,7 +30,7 @@ export function buildReport(input: ReportInput): string {
     .sort((left, right) => left.id.localeCompare(right.id));
 
   const lines: string[] = [
-    "# Evaluation report",
+    "# Accuracy evaluation",
     "",
     `Scorer: ${input.scorer}`,
     `Enrichment: ${input.provider}`,
@@ -106,7 +106,7 @@ export function buildReport(input: ReportInput): string {
     }
   }
 
-  lines.push("", "## Sample auto_route payload", "");
+  lines.push("", "## Auto-route payload", "");
   if (!input.samplePayload) {
     lines.push("None.");
   } else {
@@ -115,7 +115,7 @@ export function buildReport(input: ReportInput): string {
 
   lines.push(
     "",
-    "This report is produced by `npm run eval` from the rules scorer and the bundled mock enrichment unless you pass another scorer. LLM scores are not part of a rules run. A run with `--scorer llm` depends on the model in `LLM_MODEL` and will differ from these numbers.",
+    "This accuracy evaluation is produced by `npm run eval` with the rules scorer and the bundled research provider unless you pass another scorer. LLM scores are not part of a rules run. A run with `--scorer llm` depends on the model in `LLM_MODEL` and will differ from these numbers.",
     "",
   );
   return lines.join("\n");

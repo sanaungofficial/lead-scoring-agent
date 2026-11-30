@@ -4,7 +4,7 @@
     "industry": "Logistics",
     "research_summary": "Northwind Logistics has a layoff of about 180 roles. Headcount is about 2,400 and trending down.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "northwind-logistics.example"
   },
@@ -13,7 +13,7 @@
     "industry": "Healthcare",
     "research_summary": "Harborline Health cut about 60 roles. The people team is the buying center.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "harborline-health.example"
   },
@@ -22,7 +22,7 @@
     "industry": "Software",
     "research_summary": "Brightlane Software raised a Series C and is hiring. Headcount is about 1,200.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "brightlane.example"
   },
@@ -31,7 +31,7 @@
     "industry": "Manufacturing",
     "research_summary": "Copperline Manufacturing cut about 400 roles. Headcount is about 3,500.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "copperline-mfg.example"
   },
@@ -40,7 +40,7 @@
     "industry": "Software",
     "research_summary": "Fieldnote Analytics is shrinking. Headcount is about 640 and no separate layoff count was published.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "fieldnote.example"
   },
@@ -49,7 +49,7 @@
     "industry": "Retail",
     "research_summary": "Lumenford Retail cut about 900 roles across stores. Headcount is about 4,100.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "lumenford.example"
   },
@@ -58,7 +58,7 @@
     "industry": "Consumer",
     "research_summary": "Pebble Pine Foods is in a reorg. Headcount is about 780.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "pebblepine-foods.example"
   },
@@ -67,7 +67,7 @@
     "industry": "Software",
     "research_summary": "Aster Relay raised a Series D and is hiring. Headcount is about 2,100.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "asterrelay.example"
   },
@@ -76,7 +76,7 @@
     "industry": "Healthcare",
     "research_summary": "Bundled news notes a layoff of about 120 roles at Westbridge Clinics. The source row did not include the layoff flag.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "westbridge-clinics.example",
     "signals": {
@@ -89,7 +89,7 @@
     "industry": "Logistics",
     "research_summary": "Summit Parcel has a hiring freeze and a layoff of about 40 roles. Headcount is about 980.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "summitparcel.example"
   },
@@ -98,7 +98,7 @@
     "industry": "Construction",
     "research_summary": "Oak Iron Construction cut about 90 roles after project slowdowns. Headcount is about 1,500.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "oakiron.example"
   },
@@ -107,7 +107,7 @@
     "industry": "Financial software",
     "research_summary": "Nimbus Ledger is a Series B company and is hiring. Bundled research estimates 430 employees. The export left headcount blank.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "nimbusledger.example",
     "signals": {
@@ -119,7 +119,7 @@
     "industry": "Hospitality",
     "research_summary": "Redcedar Hospitality cut about 150 roles. Headcount is about 3,200.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "redcedar.example"
   },
@@ -128,7 +128,7 @@
     "industry": "Energy",
     "research_summary": "Halcyon Grid is in a reorg and headcount is declining. Headcount is about 2,700.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "halcyon-grid.example"
   },
@@ -137,7 +137,7 @@
     "industry": "Insurance",
     "research_summary": "Kindling Mutual is hiring. Headcount is about 1,900. No layoff was found.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "kindling-mutual.example"
   },
@@ -146,7 +146,7 @@
     "industry": "Financial services",
     "research_summary": "Marlowe Credit Union looks stable. Headcount is about 860. No workforce trigger was found.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "marlowe-cu.example"
   },
@@ -155,7 +155,7 @@
     "industry": "Hospitality",
     "research_summary": "Bluehaven Hotels cut about 300 roles. The contact is an HR manager. Headcount is about 2,200.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "bluehaven.example"
   },
@@ -164,7 +164,7 @@
     "industry": "Software",
     "research_summary": "Copper Finch Tech raised a Series A and is hiring. Headcount is about 540.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "copperfinch.example"
   },
@@ -173,7 +173,7 @@
     "industry": "Financial services",
     "research_summary": "Sable River Bank cut about 80 roles. Headcount is about 3,100.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "sableriver.example"
   },
@@ -182,7 +182,7 @@
     "industry": "Software",
     "research_summary": "Quarry Software lists the contact only as Director. Headcount is about 1,800 and layoffs are flagged.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "quarry.example"
   },
@@ -191,7 +191,7 @@
     "industry": "Software",
     "research_summary": "No public headcount was found for Vesper Robotics. Layoffs are flagged on the source row.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "vesper-robotics.example"
   },
@@ -200,7 +200,7 @@
     "industry": "Consumer",
     "research_summary": "Little Oak Studio has about 42 employees and a 5 person layoff.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "littleoak.example"
   },
@@ -209,7 +209,7 @@
     "industry": "Retail",
     "research_summary": "Continental Apex has about 28,000 employees and a large layoff. This is above the stated company band.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "continental-apex.example"
   },
@@ -218,7 +218,7 @@
     "industry": "Coaching",
     "research_summary": "Pathwise Coaching sells career coaching. Headcount is about 400.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "pathwise-coaching.example"
   },
@@ -227,7 +227,7 @@
     "industry": "Education",
     "research_summary": "Campus First lists the contact as a marketing intern.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "campusfirst.example"
   },
@@ -236,7 +236,7 @@
     "industry": "Staffing",
     "research_summary": "Peak Staffing is a staffing firm. The contact is a recruiter.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "peakstaffing.example"
   },
@@ -245,7 +245,7 @@
     "industry": "Software",
     "research_summary": "Kite Software employs the contact as a software engineer. Headcount is about 800.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "kite-software.example"
   },
@@ -254,7 +254,7 @@
     "industry": "Healthcare",
     "research_summary": "Glassmile Dental has about 35 employees. The contact is the office manager.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "glassmile.example"
   },
@@ -263,7 +263,7 @@
     "industry": "Logistics",
     "research_summary": "Highline Freight flagged layoffs. The contact is a warehouse associate.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "highline-freight.example"
   },
@@ -272,7 +272,7 @@
     "industry": "Education",
     "research_summary": "Emberline Labs lists the contact as a student career advisor.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "emberline.example"
   },
@@ -281,7 +281,7 @@
     "industry": "Software",
     "research_summary": "The Helios Apps contact has both a career transition flag and a personal layoff flag.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "helios-apps.example"
   },
@@ -290,7 +290,7 @@
     "industry": "Unknown",
     "research_summary": "No company domain was provided. The intake form flags a career transition and a personal layoff.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ]
   },
   {
@@ -298,7 +298,7 @@
     "industry": "Retail",
     "research_summary": "The Solace Retail contact has a career transition flag and no personal layoff flag.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "solace-retail.example"
   },
@@ -307,7 +307,7 @@
     "industry": "Healthcare",
     "research_summary": "Bramble Health contact is a senior manager with no transition flag. Headcount is about 1,100.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "bramble-health.example"
   },
@@ -316,7 +316,7 @@
     "industry": "Media",
     "research_summary": "Brickyard Media cut about 70 roles. The contact leads talent acquisition, not learning.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "brickyard-media.example"
   },
@@ -325,7 +325,7 @@
     "industry": "Software",
     "research_summary": "Fern Data raised a Series A. The contact leads talent acquisition. Headcount is about 900.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "fern-data.example"
   },
@@ -334,7 +334,7 @@
     "industry": "Consumer",
     "research_summary": "Northstar Goods row is missing a title. Headcount is about 1,500.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "northstar-goods.example"
   },
@@ -343,7 +343,7 @@
     "industry": "Energy",
     "research_summary": "Cobalt Mining cut about 250 roles. Headcount is about 4,500.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "cobalt-mining.example"
   },
@@ -352,7 +352,7 @@
     "industry": "Transportation",
     "research_summary": "Yellowbird Airlines has about 5,000 employees and a layoff. This sits on the top edge of the band.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "yellowbird.example"
   },
@@ -361,7 +361,7 @@
     "industry": "Insurance",
     "research_summary": "Birch and Bond Insurance has 199 employees and a layoff. This sits just under the band.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "birchbond.example"
   },
@@ -370,7 +370,7 @@
     "industry": "Outplacement",
     "research_summary": "Pond and Pine Outplacement sells outplacement services.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "pondpine-outplacement.example"
   },
@@ -379,7 +379,7 @@
     "industry": "Healthcare",
     "research_summary": "Lantern Bio has about 120 employees and a layoff.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "lantern-bio.example"
   },
@@ -388,7 +388,7 @@
     "industry": "Healthcare",
     "research_summary": "Maple Street Clinic contact is a people operations coordinator.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "maplestreet.example"
   },
@@ -397,7 +397,7 @@
     "industry": "Hardware",
     "research_summary": "Silverline Devices cut about 200 roles. The contact leads people experience. Headcount is about 2,200.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "silverline-devices.example"
   },
@@ -406,7 +406,7 @@
     "industry": "Manufacturing",
     "research_summary": "Hartwell Industrial cut about 80 roles. The contact is chief of staff. Headcount is about 1,500.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "hartwell.example"
   },
@@ -415,7 +415,7 @@
     "industry": "Financial services",
     "research_summary": "Juniper Payments has 200 employees, raised a seed round, and is hiring.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "juniper-payments.example"
   },
@@ -424,7 +424,7 @@
     "industry": "Media",
     "research_summary": "Arclight Media contact is an engineering director with no transition flag. Headcount is about 220.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "arclight-media.example"
   },
@@ -433,7 +433,7 @@
     "industry": "Healthcare",
     "research_summary": "Vela Hospitals has about 8,000 employees and a layoff.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "vela-hospitals.example"
   },
@@ -442,7 +442,7 @@
     "industry": "Retail",
     "research_summary": "Keystone Retail Group has about 15,000 employees and a reorg.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "keystone-retail.example"
   },
@@ -451,7 +451,7 @@
     "industry": "Logistics",
     "research_summary": "Open Road Logistics cut about 110 roles. The contact is a learning manager. Headcount is about 2,700.",
     "sources": [
-      "mock:bundled"
+      "bundled"
     ],
     "domain": "openroad.example"
   }

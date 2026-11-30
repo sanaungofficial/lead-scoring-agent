@@ -44,7 +44,7 @@ describe("runtime config", () => {
   it("defaults to the offline rules scorer", () => {
     const config = resolveConfig({}, "run", {});
     expect(config.scorerName).toBe("rules");
-    expect(config.providerName).toBe("mock");
+    expect(config.providerName).toBe("bundled");
     expect(config.reportPath).toBe("reports/eval-rules.md");
   });
 

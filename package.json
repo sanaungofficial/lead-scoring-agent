@@ -2,7 +2,11 @@
   "name": "lead-scoring-agent",
   "version": "1.0.0",
   "private": true,
-  "description": "Research, score, and route leads for Clearpath Careers, with an offline rules scorer and a labeled evaluation set.",
+  "description": "Research, score, and route leads for Clearpath Careers against its ideal customer profile.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sanaungofficial/lead-scoring-agent.git"
+  },
   "type": "module",
   "engines": {
     "node": ">=20"

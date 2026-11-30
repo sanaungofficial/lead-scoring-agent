@@ -1,7 +1,7 @@
 import { InputError } from "../errors";
 
 export type ScorerName = "rules" | "llm";
-export type ProviderName = "mock" | "live";
+export type ProviderName = "bundled" | "live";
 
 export type Flags = {
   scorer?: string;
@@ -82,9 +82,9 @@ export function resolveConfig(env: NodeJS.ProcessEnv, command: string, flags: Fl
   if (scorerRaw !== "rules" && scorerRaw !== "llm") {
     throw new InputError(`Unknown scorer "${scorerRaw}". Use rules or llm.`);
   }
-  const providerRaw = flags.provider ?? env.ENRICHMENT_PROVIDER ?? "mock";
-  if (providerRaw !== "mock" && providerRaw !== "live") {
-    throw new InputError(`Unknown enrichment provider "${providerRaw}". Use mock or live.`);
+  const providerRaw = flags.provider ?? env.ENRICHMENT_PROVIDER ?? "bundled";
+  if (providerRaw !== "bundled" && providerRaw !== "live") {
+    throw new InputError(`Unknown enrichment provider "${providerRaw}". Use bundled or live.`);
   }
   const apiKey = flags.scorer === "rules" ? "" : env.LLM_API_KEY || env.OPENAI_API_KEY || "";
   if (scorerRaw === "llm" && !apiKey) {

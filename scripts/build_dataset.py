@@ -488,7 +488,7 @@ def main():
             "lead_id": lead_id,
             "industry": item["industry"],
             "research_summary": item["summary"],
-            "sources": ["mock:bundled"],
+            "sources": ["bundled"],
         }
         if item["domain"]:
             enrich["domain"] = item["domain"]

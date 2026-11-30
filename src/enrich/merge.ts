@@ -16,6 +16,31 @@ export type Enrichment = {
   signals: Signals;
 };
 
+const PERSON_SIGNAL_KEYS = ["career_transition", "layoff_affected"] as const;
+
+export function companyLevelEnrichment(record: EnrichmentRecord | undefined): Enrichment {
+  if (!record) {
+    return {
+      research_summary: "No bundled research for this lead.",
+      sources: ["mock:none"],
+      signals: {},
+    };
+  }
+  const signals = { ...(record.signals ?? {}) };
+  for (const key of PERSON_SIGNAL_KEYS) {
+    delete signals[key];
+  }
+  return {
+    company: record.company,
+    domain: record.domain,
+    industry: record.industry,
+    research_summary:
+      "Company-level research matched on domain. Person-specific signals and notes were not copied.",
+    sources: ["mock:domain"],
+    signals,
+  };
+}
+
 export function recordToEnrichment(record: EnrichmentRecord | undefined): Enrichment {
   if (!record) {
     return {

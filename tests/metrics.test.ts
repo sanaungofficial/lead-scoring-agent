@@ -54,6 +54,18 @@ describe("eval math", () => {
     expect(stats.disqualify.recall).toBeCloseTo(0.5);
   });
 
+  it("returns an F1 of zero when precision and recall are both zero", () => {
+    const swapped = [
+      pair("1", "auto_route", "human_review"),
+      pair("2", "human_review", "auto_route"),
+    ];
+    const stats = tierStats(confusionMatrix(swapped));
+    expect(stats.auto_route.precision).toBe(0);
+    expect(stats.auto_route.recall).toBe(0);
+    expect(stats.auto_route.f1).toBe(0);
+    expect(formatMetric(0)).toBe("0.000");
+  });
+
   it("returns n/a when a tier was never predicted or never labeled", () => {
     const onlyAuto = [pair("1", "auto_route", "auto_route")];
     const stats = tierStats(confusionMatrix(onlyAuto));

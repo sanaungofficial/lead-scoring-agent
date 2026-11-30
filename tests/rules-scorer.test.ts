@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 
+import { applyEligibility } from "../src/route/policy";
 import { routeLead } from "../src/route/router";
 import { scoreLead } from "../src/score/rulesScorer";
 import { enriched } from "./helpers";
@@ -94,6 +95,51 @@ describe("rules scorer", () => {
     expect(result.score).toBeGreaterThanOrEqual(70);
     expect(result.confidence).toBeLessThan(0.75);
     expect(result.tier).toBe("human_review");
+  });
+
+  it("does not let stacked signals auto-route an excluded company or a non-budget title", () => {
+    const signals = {
+      headcount: 400,
+      recent_layoffs: true,
+      reorg: true,
+      funding_stage: "Series B",
+      hiring: true,
+    };
+    const agency = scoreLead(
+      enriched({
+        company: "Peak Staffing",
+        domain: "peakstaffing.example",
+        title: "CHRO",
+        signals,
+      }),
+    );
+    const agencyDecision = applyEligibility(
+      enriched({
+        company: "Peak Staffing",
+        domain: "peakstaffing.example",
+        title: "CHRO",
+        signals,
+      }),
+      agency,
+    );
+    expect(agency.score).toBeGreaterThanOrEqual(70);
+    expect(agencyDecision.decision.tier).toBe("disqualify");
+
+    const influencer = scoreLead(
+      enriched({
+        title: "HR Manager",
+        signals: { ...signals, headcount: 2200 },
+      }),
+    );
+    const influencerDecision = applyEligibility(
+      enriched({
+        title: "HR Manager",
+        signals: { ...signals, headcount: 2200 },
+      }),
+      influencer,
+    );
+    expect(influencer.score).toBeGreaterThanOrEqual(70);
+    expect(influencerDecision.decision.tier).toBe("human_review");
   });
 
   it("disqualifies competitors and staffing agencies", () => {

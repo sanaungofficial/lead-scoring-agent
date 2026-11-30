@@ -56,7 +56,7 @@ flowchart TD
   route --> evalNode
 ```
 
-Raw lead values win when they are present, including an explicit false. Blank fields are filled from research. `lead_012` has no headcount on the row, and the mock record supplies 430. `lead_009` has no layoff flag on the row, and the mock record supplies one. The rules scorer reads structured fields only. It does not read `notes` or the research summary. The optional LLM scorer does see both.
+Raw lead values win when they are present, including an explicit false. Blank fields are filled from research. `lead_012` has no headcount on the row, and the mock record supplies 430. `lead_009` has no layoff flag on the row, and the mock record supplies one. A match on domain alone copies company facts such as headcount and layoffs. It does not copy another person's transition flags or research notes. The rules scorer reads structured fields only. It does not read `notes` or the research summary. The optional LLM scorer does see both.
 
 ## Run without API keys
 
@@ -153,6 +153,7 @@ The full mismatch text, routing-reason counts, and a sample upsert payload are i
 
 - The rules scorer is the default. CI and a laptop with no API key run the same path the tests run. The LLM scorer is optional and must return the same JSON shape.
 - Confidence is applied before the score. A thin record goes to a person even when the score is low, so missing headcount cannot produce a confident disqualify.
+- Point totals do not override buyer eligibility. A staffing agency or a coaching or outplacement competitor is disqualified even when the points clear 70. An HR influencer or a talent-acquisition title stays in human review.
 - Raw values override bundled research. That keeps a rerun from replacing a value someone typed. The cost is that a wrong value in the export hides a better research fact.
 - Labels live in `data/golden.json`, separate from the lead file. The scorer never receives `expected_tier`. Unknown fields on an input row are dropped.
 - Lead files are validated up front. Duplicate ids, a missing company and person, a bad email, and a bad CSV row fail with the lead id in the message.

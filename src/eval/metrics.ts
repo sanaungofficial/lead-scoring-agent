@@ -56,9 +56,11 @@ export function tierStats(matrix: ConfusionMatrix): Record<Tier, TierStats> {
     const recall =
       truePositive + falseNegative === 0 ? null : truePositive / (truePositive + falseNegative);
     const f1 =
-      precision === null || recall === null || precision + recall === 0
+      precision === null || recall === null
         ? null
-        : (2 * precision * recall) / (precision + recall);
+        : precision + recall === 0
+          ? 0
+          : (2 * precision * recall) / (precision + recall);
     stats[tier] = { precision, recall, f1, labeled, predicted };
   }
   return stats;

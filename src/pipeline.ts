@@ -6,7 +6,8 @@ import { mergeLead } from "./enrich/merge";
 import type { Logger } from "./log";
 import { silentLogger } from "./log";
 import { toHubspotUpsert, toReviewRecord, type HubspotUpsert, type ReviewRecord } from "./route/hubspot";
-import { routeLead, type QueueReason } from "./route/router";
+import { applyEligibility } from "./route/policy";
+import type { QueueReason } from "./route/router";
 import { ScoreSchema, type EnrichedLead, type Lead, type Score, type Tier } from "./schema";
 import type { Scorer } from "./score/rulesScorer";
 
@@ -52,8 +53,8 @@ export async function runPipeline(input: {
     try {
       const enrichment = await input.provider.enrich(lead);
       const enriched = mergeLead(lead, enrichment);
-      const score = ScoreSchema.parse(await input.scorer.score(enriched));
-      const decision = routeLead(score.score, score.confidence);
+      const parsed = ScoreSchema.parse(await input.scorer.score(enriched));
+      const { score, decision } = applyEligibility(enriched, parsed);
       const review = toReviewRecord(enriched, score, decision.tier, decision.queue_reason);
       results.push({
         lead_id: lead.id,

@@ -49,6 +49,41 @@ describe("enrichment", () => {
     expect(after.tier).toBe("auto_route");
   });
 
+  it("does not copy another person's signals when research matches on domain only", async () => {
+    const shared = new MockEnrichmentProvider([
+      {
+        lead_id: "lead_person_a",
+        domain: "shared.example",
+        industry: "Software",
+        research_summary: "Person A is in a career transition after a layoff.",
+        signals: {
+          headcount: 800,
+          recent_layoffs: true,
+          career_transition: true,
+          layoff_affected: true,
+        },
+      },
+    ]);
+    const other = leads[0];
+    if (!other) throw new Error("missing lead");
+    const coworker = {
+      ...other,
+      id: "lead_person_b",
+      domain: "shared.example",
+      signals: {},
+    };
+    const enrichment = await shared.enrich(coworker);
+    expect(enrichment.signals.headcount).toBe(800);
+    expect(enrichment.signals.recent_layoffs).toBe(true);
+    expect(enrichment.signals.career_transition).toBeUndefined();
+    expect(enrichment.signals.layoff_affected).toBeUndefined();
+    expect(enrichment.research_summary).not.toContain("Person A");
+
+    const samePerson = await shared.enrich({ ...coworker, id: "lead_person_a" });
+    expect(samePerson.signals.career_transition).toBe(true);
+    expect(samePerson.signals.layoff_affected).toBe(true);
+  });
+
   it("refuses live enrichment when the search settings are missing", async () => {
     const live = new LiveSearchEnrichmentProvider({ apiUrl: "", apiKey: "" });
     await expect(live.enrich(leads[0]!)).rejects.toThrow(/SEARCH_API_URL/);

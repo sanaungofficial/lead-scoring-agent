@@ -5,7 +5,7 @@ import {
   type EnrichmentRecord,
   type Lead,
 } from "../schema";
-import { type Enrichment, recordToEnrichment } from "./merge";
+import { companyLevelEnrichment, type Enrichment, recordToEnrichment } from "./merge";
 import { z } from "zod";
 
 export type EnrichmentProvider = {
@@ -20,13 +20,14 @@ export class MockEnrichmentProvider implements EnrichmentProvider {
 
   async enrich(lead: Lead): Promise<Enrichment> {
     const byId = this.records.find((record) => record.lead_id === lead.id);
+    if (byId) return recordToEnrichment(byId);
     const byDomain =
       lead.domain === ""
         ? undefined
         : this.records.find(
             (record) => record.domain?.toLowerCase() === lead.domain.toLowerCase(),
           );
-    return recordToEnrichment(byId ?? byDomain);
+    return companyLevelEnrichment(byDomain);
   }
 }
 
